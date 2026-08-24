@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">ABC ACADEMIA</title>
+  <desc id="logo-description">Logo horizontal da ABC ACADEMIA com halter estilizado e as palavras ABC ACADEMIA.</desc>
+  <g fill="none" stroke="#0A0A0A" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M38 90h184" stroke="#FFC300" stroke-width="18"/>
+    <path d="M30 57v66M51 45v90M75 62v56M185 62v56M209 45v90M230 57v66" stroke="#FFC300" stroke-width="16"/>
+    <path d="M30 57v66M51 45v90M75 62v56M185 62v56M209 45v90M230 57v66" stroke-width="5"/>
+  </g>
+  <path d="M116 48v84" stroke="#0A0A0A" stroke-width="7"/>
+  <text x="276" y="112" fill="#FFC300" stroke="#0A0A0A" stroke-width="3" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="106" font-weight="900" letter-spacing="4">ABC</text>
+  <text x="285" y="153" fill="#FFC300" stroke="#0A0A0A" stroke-width="1.5" paint-order="stroke" font-family="Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="13">ACADEMIA</text>
+</svg>
